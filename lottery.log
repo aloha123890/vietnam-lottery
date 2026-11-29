@@ -1,27 +1,27 @@
-2026-11-30 01:19:20,572 - INFO - Date range: 2026-11-29 to 2026-11-30
-2026-11-30 01:19:20,622 - INFO - Fetching XSMN from 2026-11-29 to 2026-11-30
-2026-11-30 01:19:20,688 - INFO - Generated dataframes with data from 2025-08-08 to 2026-11-28
-2026-11-30 01:19:20,690 - INFO - Successfully loaded existing data from data/xsmn.json
-2026-11-30 01:19:20,690 - INFO - Fetching XSMN: 2026-11-29
-2026-11-30 01:19:20,690 - INFO - Fetching URL: https://xoso.com.vn/xsmn-29-11-2026.html
-2026-11-30 01:19:21,423 - INFO - Response status: 200
-2026-11-30 01:19:21,433 - INFO - Found provinces: Tiền Giang, Kiên Giang, Đà Lạt
-2026-11-30 01:19:21,434 - INFO - Successfully processed data for Tiền Giang on 2026-11-29
-2026-11-30 01:19:21,434 - INFO - Successfully processed data for Kiên Giang on 2026-11-29
-2026-11-30 01:19:21,434 - INFO - Successfully processed data for Đà Lạt on 2026-11-29
-2026-11-30 01:19:21,434 - INFO - Successfully fetched 3 results for date 2026-11-29
-2026-11-30 01:19:21,434 - INFO - Fetching XSMN: 2026-11-30
-2026-11-30 01:19:21,434 - INFO - Fetching URL: https://xoso.com.vn/xsmn-30-11-2026.html
-2026-11-30 01:19:21,933 - INFO - Response status: 200
-2026-11-30 01:19:21,943 - INFO - Found provinces: TPHCM, Đồng Tháp, Cà Mau
-2026-11-30 01:19:21,944 - WARNING - Skipping TPHCM for 2026-11-30 due to incomplete data: ['...']
-2026-11-30 01:19:21,944 - WARNING - No data or invalid data for XSMN on 2026-11-30
-2026-11-30 01:19:22,000 - INFO - Generated dataframes with data from 2025-08-08 to 2026-11-29
-2026-11-30 01:19:22,020 - INFO - Saved 1504 results to data/xsmn.json
-2026-11-30 01:19:22,034 - INFO - Saved 1504 records to data/xsmn.csv and data/xsmn.parquet
-2026-11-30 01:19:22,040 - INFO - Saved 1504 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
-2026-11-30 01:19:22,060 - INFO - Saved 1504 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
-2026-11-30 01:19:22,093 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
-2026-11-30 01:19:22,093 - INFO - Successfully fetched 1/2 days of XSMN data
-2026-11-30 01:19:22,093 - INFO - Lottery Data Fetch Summary:
-XSMN: succeeded
+2026-11-30 01:52:46,152 - INFO - Date range: 2026-11-29 to 2026-11-30
+2026-11-30 01:52:46,233 - INFO - Fetching XSMT from 2026-11-29 to 2026-11-30
+2026-11-30 01:52:46,315 - INFO - Generated dataframes with data from 2025-08-08 to 2026-11-28
+2026-11-30 01:52:46,317 - INFO - Successfully loaded existing data from data/xsmt.json
+2026-11-30 01:52:46,318 - INFO - Fetching XSMT: 2026-11-29
+2026-11-30 01:52:46,318 - INFO - Fetching URL: https://xoso.com.vn/xsmt-29-11-2026.html
+2026-11-30 01:52:46,754 - INFO - Response status: 200
+2026-11-30 01:52:46,774 - INFO - Found provinces: Khánh Hòa, Kon Tum, Huế
+2026-11-30 01:52:46,775 - INFO - Successfully processed data for Khánh Hòa on 2026-11-29
+2026-11-30 01:52:46,775 - INFO - Successfully processed data for Kon Tum on 2026-11-29
+2026-11-30 01:52:46,775 - INFO - Successfully processed data for Huế on 2026-11-29
+2026-11-30 01:52:46,775 - INFO - Successfully fetched 3 results for date 2026-11-29
+2026-11-30 01:52:46,776 - INFO - Fetching XSMT: 2026-11-30
+2026-11-30 01:52:46,776 - INFO - Fetching URL: https://xoso.com.vn/xsmt-30-11-2026.html
+2026-11-30 01:52:46,963 - INFO - Response status: 200
+2026-11-30 01:52:46,982 - INFO - Found provinces: Phú Yên, Huế
+2026-11-30 01:52:46,983 - WARNING - Skipping Phú Yên for 2026-11-30 due to incomplete data: ['...']
+2026-11-30 01:52:46,983 - WARNING - No data or invalid data for XSMT on 2026-11-30
+2026-11-30 01:52:47,048 - INFO - Generated dataframes with data from 2025-08-08 to 2026-11-29
+2026-11-30 01:52:47,079 - INFO - Saved 1159 results to data/xsmt.json
+2026-11-30 01:52:47,110 - INFO - Saved 1159 records to data/xsmt.csv and data/xsmt.parquet
+2026-11-30 01:52:47,138 - INFO - Saved 1159 records to data/xsmt-2-digits.csv and data/xsmt-2-digits.parquet
+2026-11-30 01:52:47,228 - INFO - Saved 1159 records to data/xsmt-sparse.csv and data/xsmt-sparse.parquet
+2026-11-30 01:52:47,282 - INFO - Successfully saved sparse data to data/xsmt-sparse.json
+2026-11-30 01:52:47,283 - INFO - Successfully fetched 1/2 days of XSMT data
+2026-11-30 01:52:47,283 - INFO - Lottery Data Fetch Summary:
+XSMT: succeeded
