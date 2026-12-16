@@ -1,27 +1,26 @@
-2026-12-17 02:40:10,471 - INFO - Date range: 2026-12-16 to 2026-12-17
-2026-12-17 02:40:10,522 - INFO - Fetching XSMN from 2026-12-16 to 2026-12-17
-2026-12-17 02:40:10,591 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-15
-2026-12-17 02:40:10,593 - INFO - Successfully loaded existing data from data/xsmn.json
-2026-12-17 02:40:10,594 - INFO - Fetching XSMN: 2026-12-16
-2026-12-17 02:40:10,594 - INFO - Fetching URL: https://xoso.com.vn/xsmn-16-12-2026.html
-2026-12-17 02:40:10,889 - INFO - Response status: 200
-2026-12-17 02:40:10,902 - INFO - Found provinces: Đồng Nai, Cần Thơ, Sóc Trăng
-2026-12-17 02:40:10,902 - INFO - Successfully processed data for Đồng Nai on 2026-12-16
-2026-12-17 02:40:10,902 - INFO - Successfully processed data for Cần Thơ on 2026-12-16
-2026-12-17 02:40:10,902 - INFO - Successfully processed data for Sóc Trăng on 2026-12-16
-2026-12-17 02:40:10,902 - INFO - Successfully fetched 3 results for date 2026-12-16
-2026-12-17 02:40:10,902 - INFO - Fetching XSMN: 2026-12-17
-2026-12-17 02:40:10,902 - INFO - Fetching URL: https://xoso.com.vn/xsmn-17-12-2026.html
-2026-12-17 02:40:10,920 - INFO - Response status: 200
-2026-12-17 02:40:10,936 - INFO - Found provinces: An Giang, Tây Ninh, Bình Thuận
-2026-12-17 02:40:10,936 - WARNING - Skipping An Giang for 2026-12-17 due to incomplete data: ['...']
-2026-12-17 02:40:10,936 - WARNING - No data or invalid data for XSMN on 2026-12-17
-2026-12-17 02:40:10,991 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-16
-2026-12-17 02:40:11,012 - INFO - Saved 1557 results to data/xsmn.json
-2026-12-17 02:40:11,028 - INFO - Saved 1557 records to data/xsmn.csv and data/xsmn.parquet
-2026-12-17 02:40:11,035 - INFO - Saved 1557 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
-2026-12-17 02:40:11,055 - INFO - Saved 1557 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
-2026-12-17 02:40:11,090 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
-2026-12-17 02:40:11,090 - INFO - Successfully fetched 1/2 days of XSMN data
-2026-12-17 02:40:11,090 - INFO - Lottery Data Fetch Summary:
-XSMN: succeeded
+2026-12-17 03:01:54,326 - INFO - Date range: 2026-12-16 to 2026-12-17
+2026-12-17 03:01:54,371 - INFO - Fetching XSMT from 2026-12-16 to 2026-12-17
+2026-12-17 03:01:54,418 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-15
+2026-12-17 03:01:54,419 - INFO - Successfully loaded existing data from data/xsmt.json
+2026-12-17 03:01:54,420 - INFO - Fetching XSMT: 2026-12-16
+2026-12-17 03:01:54,420 - INFO - Fetching URL: https://xoso.com.vn/xsmt-16-12-2026.html
+2026-12-17 03:01:55,308 - INFO - Response status: 200
+2026-12-17 03:01:55,316 - INFO - Found provinces: Đà Nẵng, Khánh Hòa
+2026-12-17 03:01:55,317 - INFO - Successfully processed data for Đà Nẵng on 2026-12-16
+2026-12-17 03:01:55,317 - INFO - Successfully processed data for Khánh Hòa on 2026-12-16
+2026-12-17 03:01:55,317 - INFO - Successfully fetched 2 results for date 2026-12-16
+2026-12-17 03:01:55,317 - INFO - Fetching XSMT: 2026-12-17
+2026-12-17 03:01:55,317 - INFO - Fetching URL: https://xoso.com.vn/xsmt-17-12-2026.html
+2026-12-17 03:01:56,005 - INFO - Response status: 200
+2026-12-17 03:01:56,014 - INFO - Found provinces: Quảng Bình, Bình Định, Quảng Trị
+2026-12-17 03:01:56,014 - WARNING - Skipping Quảng Bình for 2026-12-17 due to incomplete data: ['...']
+2026-12-17 03:01:56,014 - WARNING - No data or invalid data for XSMT on 2026-12-17
+2026-12-17 03:01:56,051 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-16
+2026-12-17 03:01:56,065 - INFO - Saved 1199 results to data/xsmt.json
+2026-12-17 03:01:56,077 - INFO - Saved 1199 records to data/xsmt.csv and data/xsmt.parquet
+2026-12-17 03:01:56,082 - INFO - Saved 1199 records to data/xsmt-2-digits.csv and data/xsmt-2-digits.parquet
+2026-12-17 03:01:56,095 - INFO - Saved 1199 records to data/xsmt-sparse.csv and data/xsmt-sparse.parquet
+2026-12-17 03:01:56,120 - INFO - Successfully saved sparse data to data/xsmt-sparse.json
+2026-12-17 03:01:56,121 - INFO - Successfully fetched 1/2 days of XSMT data
+2026-12-17 03:01:56,121 - INFO - Lottery Data Fetch Summary:
+XSMT: succeeded
