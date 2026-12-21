@@ -1,17 +1,27 @@
-2026-12-20 23:21:22,313 - INFO - Date range: 2026-12-20 to 2026-12-20
-2026-12-20 23:21:22,389 - INFO - Fetching XSMB from 2026-12-20 to 2026-12-20
-2026-12-20 23:21:22,439 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-19
-2026-12-20 23:21:22,440 - INFO - Successfully loaded existing data from data/xsmb.json
-2026-12-20 23:21:22,440 - INFO - Fetching XSMB: 2026-12-20
-2026-12-20 23:21:22,440 - INFO - Fetching URL: https://xoso.com.vn/xsmb-20-12-2026.html
-2026-12-20 23:21:22,985 - INFO - Response status: 200
-2026-12-20 23:21:23,003 - INFO - Successfully fetched data for 2026-12-20
-2026-12-20 23:21:23,042 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-20
-2026-12-20 23:21:23,056 - INFO - Saved 496 results to data/xsmb.json
-2026-12-20 23:21:23,070 - INFO - Saved 496 records to data/xsmb.csv and data/xsmb.parquet
-2026-12-20 23:21:23,076 - INFO - Saved 496 records to data/xsmb-2-digits.csv and data/xsmb-2-digits.parquet
-2026-12-20 23:21:23,091 - INFO - Saved 496 records to data/xsmb-sparse.csv and data/xsmb-sparse.parquet
-2026-12-20 23:21:23,137 - INFO - Successfully saved sparse data to data/xsmb-sparse.json
-2026-12-20 23:21:23,138 - INFO - Successfully fetched 1/1 days of XSMB data
-2026-12-20 23:21:23,138 - INFO - Lottery Data Fetch Summary:
-XSMB: succeeded
+2026-12-22 02:29:19,148 - INFO - Date range: 2026-12-21 to 2026-12-22
+2026-12-22 02:29:19,199 - INFO - Fetching XSMN from 2026-12-21 to 2026-12-22
+2026-12-22 02:29:19,282 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-20
+2026-12-22 02:29:19,285 - INFO - Successfully loaded existing data from data/xsmn.json
+2026-12-22 02:29:19,285 - INFO - Fetching XSMN: 2026-12-21
+2026-12-22 02:29:19,285 - INFO - Fetching URL: https://xoso.com.vn/xsmn-21-12-2026.html
+2026-12-22 02:29:19,550 - INFO - Response status: 200
+2026-12-22 02:29:19,561 - INFO - Found provinces: TPHCM, Đồng Tháp, Cà Mau
+2026-12-22 02:29:19,561 - INFO - Successfully processed data for TPHCM on 2026-12-21
+2026-12-22 02:29:19,561 - INFO - Successfully processed data for Đồng Tháp on 2026-12-21
+2026-12-22 02:29:19,562 - INFO - Successfully processed data for Cà Mau on 2026-12-21
+2026-12-22 02:29:19,562 - INFO - Successfully fetched 3 results for date 2026-12-21
+2026-12-22 02:29:19,562 - INFO - Fetching XSMN: 2026-12-22
+2026-12-22 02:29:19,562 - INFO - Fetching URL: https://xoso.com.vn/xsmn-22-12-2026.html
+2026-12-22 02:29:19,781 - INFO - Response status: 200
+2026-12-22 02:29:19,792 - INFO - Found provinces: Bến Tre, Vũng Tàu, Bạc Liêu
+2026-12-22 02:29:19,792 - WARNING - Skipping Bến Tre for 2026-12-22 due to incomplete data: ['...']
+2026-12-22 02:29:19,792 - WARNING - No data or invalid data for XSMN on 2026-12-22
+2026-12-22 02:29:19,857 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-21
+2026-12-22 02:29:19,882 - INFO - Saved 1573 results to data/xsmn.json
+2026-12-22 02:29:19,900 - INFO - Saved 1573 records to data/xsmn.csv and data/xsmn.parquet
+2026-12-22 02:29:19,907 - INFO - Saved 1573 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
+2026-12-22 02:29:19,928 - INFO - Saved 1573 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
+2026-12-22 02:29:19,970 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
+2026-12-22 02:29:19,970 - INFO - Successfully fetched 1/2 days of XSMN data
+2026-12-22 02:29:19,970 - INFO - Lottery Data Fetch Summary:
+XSMN: succeeded
